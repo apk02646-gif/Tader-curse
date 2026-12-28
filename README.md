@@ -17,6 +17,10 @@ Material educativo en español para aprender trading desde cero, analizar mercad
 9. [Gestión del riesgo](09-gestion-riesgo/README.md)
 10. [Prácticas y proyecto final](10-practicas/README.md)
 
+## Guía visual
+
+Se añadieron ilustraciones SVG originales para orientarse en la interfaz de MetaTrader 5, reconocer las partes de una vela, entender la estructura del mercado y los indicadores, seguir el flujo de un robot y visualizar un cálculo básico de riesgo. Son esquemas didácticos, no capturas reales ni cotizaciones en vivo.
+
 ## Cómo estudiar
 
 - Sigue los módulos en orden y toma notas.
