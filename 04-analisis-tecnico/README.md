@@ -1,12 +1,24 @@
 # Módulo 4 — Análisis técnico
 
+## Cómo leer una vela
+
+![Partes de una vela japonesa](../assets/velas-japonesas.svg)
+
+El cuerpo muestra la diferencia entre apertura y cierre. Las mechas muestran los extremos alcanzados durante el periodo. El color es una convención visual; comprueba la configuración de tu plataforma.
+
 ## Estructura del mercado
+
+![Ejemplo esquemático de tendencia, soporte y resistencia](../assets/estructura-mercado.svg)
+
 - Tendencia alcista: máximos y mínimos crecientes.
 - Tendencia bajista: máximos y mínimos decrecientes.
 - Rango: precio oscilando entre zonas sin dirección clara.
 - Soporte y resistencia: zonas de posible reacción, no líneas infalibles.
 
 ## Herramientas
+
+![Representación conceptual de medias móviles y RSI](../assets/indicadores-esquema.svg)
+
 - Medias móviles: suavizan el precio; son indicadores rezagados.
 - RSI: mide la velocidad del movimiento; una lectura extrema no implica giro inmediato.
 - MACD: compara medias móviles para estudiar impulso.
