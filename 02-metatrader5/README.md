@@ -1,12 +1,16 @@
 # Módulo 2 — MetaTrader 5
 
+![Esquema orientativo de la interfaz de MetaTrader 5](../assets/mt5-interfaz-esquema.svg)
+
+<small>Ilustración conceptual: los paneles pueden variar según la versión, el idioma y la configuración. No es una captura real.</small>
+
 ## Instalación y primera configuración
 1. Descarga MetaTrader 5 desde el sitio oficial o desde el enlace verificado de tu intermediario.
 2. Comprueba que el editor/instalador corresponde a MetaTrader 5, no a MetaTrader 4.
 3. Abre una cuenta demo o inicia sesión en una cuenta de práctica.
 4. En **Observación del mercado**, muestra los símbolos que quieras estudiar.
 5. Abre un gráfico y selecciona temporalidad: M1, M5, M15, H1, H4 o D1, entre otras.
-6. Aprende a usar Market Watch, Navegador, Caja de herramientas y Probador de estrategias.
+6. Aprende a usar Observación del mercado, Navegador, Caja de herramientas y Probador de estrategias.
 
 ## Elementos de un gráfico
 - Velas: apertura, máximo, mínimo y cierre.
