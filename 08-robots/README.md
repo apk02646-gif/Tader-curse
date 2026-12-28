@@ -1,5 +1,9 @@
 # Módulo 8 — Robots y automatización
 
+![Flujo conceptual de un robot de trading](../assets/flujo-robot.svg)
+
+El diagrama muestra un proceso seguro simplificado: iniciar, leer datos, validar reglas y riesgo, y registrar. Si una validación falla, el robot debe abstenerse de operar y dejar constancia del motivo.
+
 ## Componentes de un Expert Advisor
 - `OnInit()`: inicialización y validación de parámetros.
 - `OnTick()`: lógica ejecutada al llegar un tick.
