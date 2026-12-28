@@ -1,6 +1,8 @@
 # Módulo 9 — Gestión del riesgo
 
-La gestión del riesgo no elimina pérdidas; busca limitar su impacto.
+![Ejemplo visual de cálculo conceptual del riesgo](../assets/gestion-riesgo.svg)
+
+La gestión del riesgo no elimina pérdidas; busca limitar su impacto. La cifra del diagrama es solo un ejemplo matemático y no una recomendación de cuánto arriesgar.
 
 ## Conceptos
 - Riesgo monetario: cantidad que se perdería si se alcanza el stop, estimada con el valor del tick y el tamaño de posición.
