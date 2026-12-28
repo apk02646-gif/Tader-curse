@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# MetaTrader / MetaEditor build outputs
+*.ex5
+*.ex4
+*.log
+
+# Local data and exports
+*.csv
+*.xlsx
+*.sqlite
+.DS_Store
